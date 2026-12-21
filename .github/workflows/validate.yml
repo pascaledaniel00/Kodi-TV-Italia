@@ -20,7 +20,7 @@ jobs:
         uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - name: Validate catalog and build playlist
+      - name: Validate catalog and build outputs
         run: python scripts/build.py
-      - name: Ensure generated playlist is committed and current
-        run: git diff --exit-code -- output/italia.m3u
+      - name: Ensure generated outputs are committed and current
+        run: git diff --exit-code -- output/italia.m3u output/accessi-ufficiali.json
