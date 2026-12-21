@@ -3,6 +3,24 @@
   "description": "Accessi a servizi ufficiali web/app. Non sono URL IPTV per PVR IPTV Simple Client.",
   "channels": [
     {
+      "id": "canale-italia",
+      "name": "Canale Italia",
+      "country": "IT",
+      "region": null,
+      "group": "Generaliste",
+      "status": "B",
+      "lcn": null,
+      "editor": "Gruppo Canale Italia",
+      "official_urls": [
+        "https://canaleitalia.it/streaming/",
+        "https://canaleitalia.it/"
+      ],
+      "proof_url": "https://canaleitalia.it/streaming/",
+      "stream_url": null,
+      "epg_id": null,
+      "notes": "Pagina ufficiale con dirette streaming; nessun endpoint M3U autorizzato e compatibilità PVR verificati."
+    },
+    {
       "id": "la7",
       "name": "La7",
       "country": "IT",
@@ -55,6 +73,24 @@
       "notes": "Dirette ufficiali gratuite tramite Mediaset Infinity; alcuni contenuti richiedono account. Nessun endpoint M3U autorizzato verificato."
     },
     {
+      "id": "sky-tg24",
+      "name": "Sky TG24",
+      "country": "IT",
+      "region": null,
+      "group": "News",
+      "status": "B",
+      "lcn": null,
+      "editor": "Sky Italia",
+      "official_urls": [
+        "https://tg24.sky.it/diretta",
+        "https://tg24.sky.it/"
+      ],
+      "proof_url": "https://tg24.sky.it/diretta",
+      "stream_url": null,
+      "epg_id": null,
+      "notes": "Diretta news H24 sul sito ufficiale e app Sky TG24. Accesso web/app; nessun endpoint M3U autorizzato verificato."
+    },
+    {
       "id": "rai-dirette",
       "name": "Dirette Rai (Rai 1, 2, 3 e canali tematici)",
       "country": "IT",
@@ -72,21 +108,23 @@
       "notes": "Catalogo ufficiale delle dirette Rai; accesso tramite RaiPlay, non endpoint M3U autorizzato verificato."
     },
     {
-      "id": "elive-brescia",
-      "name": "ÈliveBrescia TV",
+      "id": "supertennis",
+      "name": "SuperTennis TV",
       "country": "IT",
-      "region": "Lombardia",
-      "group": "Lombardia",
+      "region": null,
+      "group": "Sport",
       "status": "B",
-      "lcn": 181,
-      "editor": "ÈliveBrescia",
+      "lcn": null,
+      "editor": "Federazione Italiana Tennis e Padel (FITP)",
       "official_urls": [
-        "https://www.elivebrescia.tv/"
+        "https://plus.supertennis.tv/benvenuto",
+        "https://plus.supertennis.tv/information/visit",
+        "https://www.supertennis.tv/live-streaming"
       ],
-      "proof_url": "https://www.elivebrescia.tv/",
+      "proof_url": "https://plus.supertennis.tv/benvenuto",
       "stream_url": null,
       "epg_id": null,
-      "notes": "L'editore dichiara dirette su Èlive TV e canali social; LCN 181 riportato dall'editore. Nessun endpoint M3U autorizzato verificato."
+      "notes": "Canale lineare SuperTennis TV disponibile gratuitamente previa registrazione; app ufficiale disponibile anche su Fire TV. Alcuni eventi multicanale sono premium o riservati ai tesserati. Nessun endpoint M3U autorizzato verificato."
     },
     {
       "id": "espansione-tv",
@@ -212,6 +250,23 @@
       "notes": "Il sito ufficiale dichiara TT Diretta TV in streaming. Nessun endpoint M3U autorizzato verificato."
     },
     {
+      "id": "elive-brescia",
+      "name": "ÈliveBrescia TV",
+      "country": "IT",
+      "region": "Lombardia",
+      "group": "Lombardia",
+      "status": "B",
+      "lcn": 181,
+      "editor": "ÈliveBrescia",
+      "official_urls": [
+        "https://www.elivebrescia.tv/"
+      ],
+      "proof_url": "https://www.elivebrescia.tv/",
+      "stream_url": null,
+      "epg_id": null,
+      "notes": "L'editore dichiara dirette su Èlive TV e canali social; LCN 181 riportato dall'editore. Nessun endpoint M3U autorizzato verificato."
+    },
+    {
       "id": "top-calcio-24",
       "name": "Top Calcio 24",
       "country": "IT",
@@ -223,12 +278,13 @@
       "official_urls": [
         "https://www.mediapason.it/topcalcio24/",
         "https://www.youtube.com/@QsvsTopCalcio24",
-        "https://www.mediapason.it/"
+        "https://www.mediapason.it/",
+        "https://play.google.com/store/apps/details?id=it.babyloncloud.top_calcio_24"
       ],
       "proof_url": "https://www.mediapason.it/topcalcio24/",
       "stream_url": null,
       "epg_id": null,
-      "notes": "Mediapason indica sito, YouTube e app come modalità ufficiali. Diretta H24 sul canale YouTube verificato QSVS; nessun endpoint M3U autorizzato e testato."
+      "notes": "Mediapason indica sito, YouTube e app come modalità ufficiali. L'app Android del gruppo dichiara la diretta 24/7 di Top Calcio 24; compatibilità Fire TV da verificare. Nessun endpoint M3U autorizzato e testato."
     }
   ]
 }
