@@ -10,6 +10,7 @@
 - [ ] Prima playlist M3U non vuota con soli stream A.
 
 ## Fase 2 — Copertura
+- [x] Estendere il registro nazionale a Sky TG24, SuperTennis TV e Canale Italia.
 - [ ] Completare il censimento dei canali nazionali in chiaro.
 - [ ] Ampliare Lombardia: Milano, Varese, Como, Bergamo, Brescia, Cremona, Mantova, Pavia, Sondrio e Lodi.
 - [ ] Estendere il censimento alle altre 19 regioni.
