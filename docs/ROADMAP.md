@@ -4,7 +4,7 @@
 - [x] Repository e struttura iniziale.
 - [x] Criteri di ammissione delle fonti.
 - [x] Individuazione della presenza ufficiale online di Top Calcio 24.
-- [x] Primo registro di accessi web/app nazionali e lombardi (13 voci).
+- [x] Primo registro di accessi web/app nazionali e lombardi (16 voci).
 - [x] Generazione separata M3U e accessi esterni.
 - [ ] Verifica editoriale/tecnica dei singoli endpoint M3U.
 - [ ] Prima playlist M3U non vuota con soli stream A.
