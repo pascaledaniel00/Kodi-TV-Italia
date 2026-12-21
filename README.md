@@ -6,16 +6,16 @@ Progetto per costruire un bouquet TV italiano per Kodi usando esclusivamente flu
 
 ## Stato del progetto — prima ricognizione
 
-Il catalogo contiene **13 voci ufficiali di accesso web/app** (nazionali e lombarde), ma al momento **zero flussi M3U sono stati ammessi**: la compatibilità tecnica e l'autorizzazione alla pubblicazione in playlist non sono ancora state dimostrate per questi servizi.
+Il catalogo contiene **16 voci ufficiali di accesso web/app** (nazionali e lombarde), ma al momento **zero flussi M3U sono stati ammessi**: la compatibilità tecnica e l'autorizzazione alla pubblicazione in playlist non sono ancora state dimostrate per questi servizi.
 
 Questo non significa che le dirette non funzionino sui rispettivi siti o app. Significa che non le presenteremo come canali PVR Kodi finché non avremo un endpoint ufficiale/autorizzato e testato.
 
 | Area | Stato |
 |---|---|
 | Repository, struttura e criteri | Avviati |
-| Catalogo ufficiale web/app | 13 voci censite |
-| Top Calcio 24 | Diretta ufficiale H24 individuata; accesso esterno |
-| Emittenti lombarde | 9 voci locali/regionali censite oltre ai servizi nazionali |
+| Catalogo ufficiale web/app | 16 voci censite |
+| Top Calcio 24 | Diretta ufficiale H24 e app Android ufficiale individuate; uso Fire TV da verificare |
+| Emittenti lombarde | 9 voci locali/regionali lombarde censite |
 | Playlist M3U PVR | 0 canali verificati, correttamente vuota |
 | EPG XMLTV | Da costruire su mapping verificati |
 | Test Fire TV / Kodi | Da eseguire |
@@ -42,6 +42,9 @@ Mediapason indica il proprio sito, YouTube e l'app come modalità ufficiali di v
 
 - [Pagina ufficiale Mediapason](https://www.mediapason.it/topcalcio24/)
 - [Canale YouTube ufficiale QSVS](https://www.youtube.com/@QsvsTopCalcio24)
+- [App ufficiale Telelombardia TV / Top Calcio 24 su Google Play](https://play.google.com/store/apps/details?id=it.babyloncloud.top_calcio_24)
+
+L'app Android è documentata dallo sviluppatore per smartphone/tablet; non abbiamo ancora verificato la compatibilità con Fire TV. Non è una scorciatoia per creare una playlist M3U.
 
 ## Accessi ufficiali già censiti
 
