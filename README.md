@@ -1,66 +1,75 @@
 # Kodi TV Italia
 
-Progetto per creare un bouquet IPTV italiano per Kodi, basato esclusivamente su flussi gratuiti e autorizzati dagli editori.
+Progetto per costruire un bouquet TV italiano per Kodi usando esclusivamente flussi gratuiti e fonti autorizzate dagli editori.
 
 **Obiettivo:** massima copertura nazionale e regionale, con priorità alla Lombardia e a Top Calcio 24.
 
-## Stato del progetto
+## Stato del progetto — prima ricognizione
 
-Questa è la prima base tecnica. Non contiene ancora una playlist popolata: un canale entra nel bouquet M3U solo dopo aver verificato sia la titolarità/autorizzazione della fonte sia la compatibilità tecnica con Kodi PVR IPTV Simple Client.
+Il catalogo contiene **13 voci ufficiali di accesso web/app** (nazionali e lombarde), ma al momento **zero flussi M3U sono stati ammessi**: la compatibilità tecnica e l'autorizzazione alla pubblicazione in playlist non sono ancora state dimostrate per questi servizi.
+
+Questo non significa che le dirette non funzionino sui rispettivi siti o app. Significa che non le presenteremo come canali PVR Kodi finché non avremo un endpoint ufficiale/autorizzato e testato.
 
 | Area | Stato |
 |---|---|
-| Struttura repository e criteri di ammissione | Avviata |
-| Top Calcio 24 | Fonte ufficiale individuata; integrazione M3U non ancora verificata |
-| Canali nazionali | Da verificare singolarmente |
-| Emittenti regionali/locali | Censimento e verifica in corso |
-| M3U + XMLTV | Da generare dopo l'audit |
-| Installazione Fire TV / Kodi | Da testare |
+| Repository, struttura e criteri | Avviati |
+| Catalogo ufficiale web/app | 13 voci censite |
+| Top Calcio 24 | Diretta ufficiale H24 individuata; accesso esterno |
+| Emittenti lombarde | 9 voci locali/regionali censite oltre ai servizi nazionali |
+| Playlist M3U PVR | 0 canali verificati, correttamente vuota |
+| EPG XMLTV | Da costruire su mapping verificati |
+| Test Fire TV / Kodi | Da eseguire |
 
-## Architettura prevista
+## Architettura
 
-- **Kodi PVR IPTV Simple Client**: motore Live TV ufficiale Kodi per playlist M3U e guida XMLTV.
-- **Catalogo del progetto**: registro delle emittenti, fonti, stato di verifica, gruppi e metadati.
-- **Generatore**: produce M3U e, quando disponibili fonti EPG affidabili, XMLTV.
-- **GitHub Actions**: controlli automatici e aggiornamento periodico senza rimuovere canali per errori temporanei.
-- **Accessi esterni ufficiali**: app o pagine web dell'editore quando il servizio non offre uno stream M3U autorizzato.
+- **Kodi PVR IPTV Simple Client**: motore Live TV per playlist M3U e guida XMLTV.
+- **Catalogo**: emittenti, editori, fonti, stato di verifica, gruppi e metadati.
+- **Generatore**: produce M3U solo per canali di livello A e un registro separato per i link ufficiali web/app.
+- **GitHub Actions**: controlla la coerenza dei file generati.
+- **Accessi esterni ufficiali**: siti, app e dirette social degli editori quando non esiste un endpoint M3U autorizzato.
 
-## Regola fondamentale: legalità prima della quantità
+## Stati delle fonti
 
-La presenza di un URL in una playlist pubblica, in un repository IPTV o in un motore di ricerca **non dimostra** che la ritrasmissione sia autorizzata. Non importiamo automaticamente playlist di terzi e non includiamo link a canali pay, stream estratti da servizi con DRM o mirror non riconducibili all'editore.
+- **A — Ufficiale e testato:** endpoint pubblicato/autorizzato dall'editore e riproduzione Kodi verificata. Ammesso in M3U.
+- **B — Ufficiale web/app:** diretta o piattaforma ufficiale individuata, ma endpoint M3U autorizzato e compatibilità PVR non verificati. Non va nella playlist.
+- **C — Candidato:** emittente da approfondire; non va nella playlist.
 
-Ogni voce deve avere:
-1. editore/emittente identificato;
-2. pagina ufficiale che pubblica la diretta o documenta la distribuzione;
-3. URL di streaming pubblicato dall'editore o autorizzazione verificabile;
-4. compatibilità tecnica testata in Kodi;
-5. EPG solo se la corrispondenza del canale è attendibile.
+La presenza di un URL in una playlist pubblica o in un repository IPTV non dimostra l'autorizzazione alla ritrasmissione. Non importiamo automaticamente playlist di terzi e non includiamo canali pay, stream estratti da servizi DRM o mirror non riconducibili all'editore.
 
 ## Top Calcio 24
 
-Mediapason indica come modalità ufficiali di visione il proprio sito, YouTube e l'app Top Calcio 24. La diretta YouTube ufficiale è quindi il fallback iniziale. Non convertiremo il player YouTube in un URL HLS/M3U estratto: prima occorre una modalità d'integrazione supportata e autorizzata dall'editore.
+Mediapason indica il proprio sito, YouTube e l'app come modalità ufficiali di visione. La diretta YouTube ufficiale è il fallback iniziale. Non estrarremo il flusso del player YouTube per trasformarlo in un URL M3U.
 
 - [Pagina ufficiale Mediapason](https://www.mediapason.it/topcalcio24/)
-- [Canale YouTube ufficiale QSVS / Telelombardia](https://www.youtube.com/@QsvsTopCalcio24)
-- [App Top Calcio 24 su App Store](https://apps.apple.com/it/app/top-calcio-24/id1607350456)
+- [Canale YouTube ufficiale QSVS](https://www.youtube.com/@QsvsTopCalcio24)
 
-## Installazione prevista
+## Accessi ufficiali già censiti
+
+- [Registro leggibile degli accessi ufficiali](docs/ACCESSI_UFFICIALI.md)
+- [Catalogo JSON](catalog/channels.json)
+- [Registro generato JSON](output/accessi-ufficiali.json)
+
+Questi link sono siti/app e **non** vanno inseriti in PVR IPTV Simple Client come se fossero flussi.
+
+## Installazione futura
 
 1. Installare Kodi.
 2. Installare dal repository ufficiale Kodi **PVR IPTV Simple Client**.
-3. Configurare l'URL M3U e, quando disponibile, l'URL XMLTV pubblicati da questo repository.
+3. Configurare l'URL M3U e, quando disponibile, l'URL XMLTV pubblicati dal progetto.
 4. Abilitare Live TV nelle impostazioni di Kodi.
 
-La configurazione finale e gli URL saranno documentati quando il bouquet avrà superato i controlli automatici e i test su dispositivo.
+La configurazione sarà pubblicata solo dopo audit, generazione e test reali.
 
 ## Struttura
 
-- `catalog/channels.json`: catalogo controllato delle emittenti.
-- `docs/SOURCE_POLICY.md`: criteri di ammissione e livelli di verifica.
-- `docs/ROADMAP.md`: fasi di sviluppo e test.
-- `scripts/build.py`: validazione e generazione della playlist.
-- `output/italia.m3u`: playlist generata (inizialmente senza canali non verificati).
+- `catalog/channels.json`: catalogo controllato.
+- `docs/SOURCE_POLICY.md`: criteri di ammissione.
+- `docs/ACCESSI_UFFICIALI.md`: siti e app ufficiali.
+- `docs/ROADMAP.md`: fasi e test.
+- `scripts/build.py`: validazione e generazione.
+- `output/italia.m3u`: playlist PVR (solo fonti A).
+- `output/accessi-ufficiali.json`: link web/app esterni.
 
 ## Licenza
 
-Il codice originale del progetto è rilasciato con licenza MIT. I marchi, i loghi, i programmi e i flussi restano di proprietà dei rispettivi titolari. Il progetto non ospita né ritrasmette contenuti video.
+Il codice originale è rilasciato con licenza MIT. Marchi, loghi, programmi e flussi restano di proprietà dei rispettivi titolari. Il progetto non ospita né ritrasmette contenuti video.
