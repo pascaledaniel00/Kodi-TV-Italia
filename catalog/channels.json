@@ -229,6 +229,61 @@
       "stream_url": null,
       "epg_id": null,
       "notes": "Sito ufficiale con sezione La TV in diretta; dichiara copertura Lombardia, Piemonte orientale e parte del Veneto. Nessun endpoint M3U autorizzato verificato."
+    },
+    {
+      "id": "sky-tg24",
+      "name": "Sky TG24",
+      "country": "IT",
+      "region": null,
+      "group": "News",
+      "status": "B",
+      "lcn": null,
+      "editor": "Sky Italia",
+      "official_urls": [
+        "https://tg24.sky.it/diretta",
+        "https://tg24.sky.it/"
+      ],
+      "proof_url": "https://tg24.sky.it/diretta",
+      "stream_url": null,
+      "epg_id": null,
+      "notes": "Diretta news H24 sul sito ufficiale e app Sky TG24. Accesso web/app; nessun endpoint M3U autorizzato verificato."
+    },
+    {
+      "id": "supertennis",
+      "name": "SuperTennis TV",
+      "country": "IT",
+      "region": null,
+      "group": "Sport",
+      "status": "B",
+      "lcn": null,
+      "editor": "Federazione Italiana Tennis e Padel (FITP)",
+      "official_urls": [
+        "https://plus.supertennis.tv/benvenuto",
+        "https://plus.supertennis.tv/information/visit",
+        "https://www.supertennis.tv/live-streaming"
+      ],
+      "proof_url": "https://plus.supertennis.tv/benvenuto",
+      "stream_url": null,
+      "epg_id": null,
+      "notes": "Canale lineare SuperTennis TV disponibile gratuitamente previa registrazione; app ufficiale disponibile anche su Fire TV. Alcuni eventi multicanale sono premium o riservati ai tesserati. Nessun endpoint M3U autorizzato verificato."
+    },
+    {
+      "id": "canale-italia",
+      "name": "Canale Italia",
+      "country": "IT",
+      "region": null,
+      "group": "Generaliste",
+      "status": "B",
+      "lcn": null,
+      "editor": "Gruppo Canale Italia",
+      "official_urls": [
+        "https://canaleitalia.it/streaming/",
+        "https://canaleitalia.it/"
+      ],
+      "proof_url": "https://canaleitalia.it/streaming/",
+      "stream_url": null,
+      "epg_id": null,
+      "notes": "Pagina ufficiale con dirette streaming; nessun endpoint M3U autorizzato e compatibilità PVR verificati."
     }
   ]
 }
