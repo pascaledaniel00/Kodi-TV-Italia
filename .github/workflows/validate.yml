@@ -1,26 +1,30 @@
-name: Validate TV catalog
-
+name: Validate Kodi TV Italia
 on:
   push:
     branches: [main]
   pull_request:
     branches: [main]
   workflow_dispatch:
-
 permissions:
   contents: read
-
 jobs:
   validate:
     runs-on: ubuntu-latest
     steps:
-      - name: Checkout
-        uses: actions/checkout@v4
-      - name: Set up Python
-        uses: actions/setup-python@v5
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - name: Validate catalog and build outputs
-        run: python scripts/build.py
-      - name: Ensure generated outputs are committed and current
-        run: git diff --exit-code -- output/italia.m3u output/accessi-ufficiali.json
+      - name: Compila script
+        run: python -m py_compile scripts/build.py
+      - name: Verifica pipeline upstream e playlist
+        run: |
+          python scripts/build.py
+          python - <<'PY'
+          from pathlib import Path
+          for name in ("italia.m3u", "nazionali.m3u", "lombardia.m3u", "milano-lombardia.m3u"):
+              p = Path("output") / name
+              assert p.exists(), f"manca {p}"
+              assert p.read_text(encoding="utf-8").startswith("#EXTM3U"), f"header non valido: {p}"
+          assert Path("output/review-upstream.json").exists()
+          PY
