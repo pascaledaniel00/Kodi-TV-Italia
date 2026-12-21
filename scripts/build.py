@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Validate the curated channel catalog and generate an M3U of A-grade streams."""
+"""Validate the curated channel catalog and generate Kodi and official-access outputs."""
 from __future__ import annotations
 
 import json
@@ -9,6 +9,7 @@ from urllib.parse import urlparse
 ROOT = Path(__file__).resolve().parents[1]
 CATALOG = ROOT / "catalog" / "channels.json"
 OUTPUT = ROOT / "output" / "italia.m3u"
+ACCESS = ROOT / "output" / "accessi-ufficiali.json"
 
 
 def main() -> None:
@@ -19,6 +20,7 @@ def main() -> None:
     seen_ids: set[str] = set()
     seen_urls: set[str] = set()
     playable: list[dict] = []
+    external: list[dict] = []
 
     for channel in data["channels"]:
         channel_id = channel.get("id")
@@ -38,10 +40,17 @@ def main() -> None:
                 raise SystemExit(f"{channel_id}: duplicate stream URL")
             seen_urls.add(stream_url)
             playable.append(channel)
-        elif stream_url:
-            raise SystemExit(
-                f"{channel_id}: only A-grade channels may publish stream_url"
-            )
+        elif status == "B":
+            if stream_url:
+                raise SystemExit(f"{channel_id}: B-grade entries cannot have stream_url")
+            if not channel.get("official_urls") or not channel.get("proof_url"):
+                raise SystemExit(f"{channel_id}: B-grade entry needs official and proof URLs")
+            external.append(channel)
+        elif status == "C":
+            if stream_url:
+                raise SystemExit(f"{channel_id}: C-grade entries cannot have stream_url")
+        else:
+            raise SystemExit(f"{channel_id}: unsupported status {status!r}")
 
     lines = ["#EXTM3U"]
     for channel in sorted(playable, key=lambda item: (item.get("lcn") is None, item.get("lcn") or 9999, item["name"])):
@@ -57,7 +66,12 @@ def main() -> None:
 
     OUTPUT.parent.mkdir(parents=True, exist_ok=True)
     OUTPUT.write_text("\n".join(lines) + "\n", encoding="utf-8")
-    print(f"Validated {len(data['channels'])} catalog entries; generated {len(playable)} M3U channels.")
+    ACCESS.write_text(json.dumps({
+        "schema_version": 1,
+        "description": "Accessi a servizi ufficiali web/app. Non sono URL IPTV per PVR IPTV Simple Client.",
+        "channels": sorted(external, key=lambda item: (item.get("region") or "", item.get("group") or "", item["name"]))
+    }, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    print(f"Validated {len(data['channels'])} catalog entries; {len(playable)} M3U channels; {len(external)} official external access points.")
 
 
 if __name__ == "__main__":
