@@ -83,12 +83,13 @@
       "official_urls": [
         "https://www.mediapason.it/topcalcio24/",
         "https://www.youtube.com/@QsvsTopCalcio24",
-        "https://www.mediapason.it/"
+        "https://www.mediapason.it/",
+        "https://play.google.com/store/apps/details?id=it.babyloncloud.top_calcio_24"
       ],
       "proof_url": "https://www.mediapason.it/topcalcio24/",
       "stream_url": null,
       "epg_id": null,
-      "notes": "Mediapason indica sito, YouTube e app come modalità ufficiali. Diretta H24 sul canale YouTube verificato QSVS; nessun endpoint M3U autorizzato e testato."
+      "notes": "Mediapason indica sito, YouTube e app come modalità ufficiali. L'app Android del gruppo dichiara la diretta 24/7 di Top Calcio 24; compatibilità Fire TV da verificare. Nessun endpoint M3U autorizzato e testato."
     },
     {
       "id": "telelombardia",
