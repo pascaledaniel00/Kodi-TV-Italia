@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "channels": [
+    {
+      "id": "top-calcio-24",
+      "name": "Top Calcio 24",
+      "country": "IT",
+      "region": "Lombardia",
+      "group": "Sport",
+      "status": "B",
+      "lcn": 12,
+      "editor": "Gruppo Mediapason",
+      "official_urls": [
+        "https://www.mediapason.it/topcalcio24/",
+        "https://www.youtube.com/@QsvsTopCalcio24",
+        "https://apps.apple.com/it/app/top-calcio-24/id1607350456"
+      ],
+      "stream_url": null,
+      "epg_id": null,
+      "notes": "Mediapason indica sito, YouTube e app come modalità ufficiali. Nessun endpoint M3U autorizzato e testato in questa fase; mantenere come accesso esterno ufficiale."
+    }
+  ]
+}
