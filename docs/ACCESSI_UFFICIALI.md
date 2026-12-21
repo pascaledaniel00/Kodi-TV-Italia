@@ -10,10 +10,15 @@ Questa sezione raccoglie emittenti per cui è stata trovata una pagina o piattaf
 - [Mediaset Infinity — dirette Mediaset](https://mediasetinfinity.mediaset.it/)
 - [La7 — diretta](https://tg.la7.it/dirette-tv)
 - [TV8 — streaming](https://www.tv8.it/streaming)
+- [Sky TG24 — diretta H24](https://tg24.sky.it/diretta)
+- [SuperTennis TV — SuperTennis+](https://plus.supertennis.tv/benvenuto) (diretta lineare gratuita previa registrazione; contenuti aggiuntivi anche premium)
+- [Canale Italia — dirette streaming](https://canaleitalia.it/streaming/)
 
 ## Lombardia
 
-- **Top Calcio 24:** [Mediapason](https://www.mediapason.it/topcalcio24/) · [YouTube QSVS verificato](https://www.youtube.com/@QsvsTopCalcio24)
+- **Top Calcio 24:** [Mediapason](https://www.mediapason.it/topcalcio24/) · [YouTube QSVS verificato](https://www.youtube.com/@QsvsTopCalcio24) · [app ufficiale Telelombardia TV / Top Calcio 24](https://play.google.com/store/apps/details?id=it.babyloncloud.top_calcio_24)
+
+L'app Android del gruppo dichiara la diretta 24/7 di Top Calcio 24. La compatibilità Fire TV e la disponibilità nello store Fire OS non sono ancora verificate.
 - **Telelombardia:** [Mediapason](https://www.mediapason.it/telelombardia/)
 - **Telenova:** [sito ufficiale](https://www.telenova.it/)
 - **Telecolor:** [sito ufficiale](https://www.telecolor.net/)
