@@ -49,6 +49,7 @@ L'app Android è documentata dallo sviluppatore per smartphone/tablet; non abbia
 ## Accessi ufficiali già censiti
 
 - [Registro leggibile degli accessi ufficiali](docs/ACCESSI_UFFICIALI.md)
+- [Scouting delle emittenti regionali da verificare](docs/SCOUTING_REGIONALE.md)
 - [Catalogo JSON](catalog/channels.json)
 - [Registro generato JSON](output/accessi-ufficiali.json)
 
