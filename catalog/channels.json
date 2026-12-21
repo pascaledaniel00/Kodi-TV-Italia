@@ -1,6 +1,76 @@
 {
   "schema_version": 1,
+  "policy": "Only status A channels with an editor-published or explicitly authorized HTTPS stream may be emitted in M3U. Status B entries are official web/app access points and must never be treated as PVR playlist URLs.",
   "channels": [
+    {
+      "id": "rai-dirette",
+      "name": "Dirette Rai (Rai 1, 2, 3 e canali tematici)",
+      "country": "IT",
+      "region": null,
+      "group": "Rai",
+      "status": "B",
+      "lcn": null,
+      "editor": "Rai",
+      "official_urls": [
+        "https://www.raiplay.it/dirette"
+      ],
+      "proof_url": "https://www.raiplay.it/dirette",
+      "stream_url": null,
+      "epg_id": null,
+      "notes": "Catalogo ufficiale delle dirette Rai; accesso tramite RaiPlay, non endpoint M3U autorizzato verificato."
+    },
+    {
+      "id": "mediaset-dirette",
+      "name": "Dirette Mediaset",
+      "country": "IT",
+      "region": null,
+      "group": "Mediaset",
+      "status": "B",
+      "lcn": null,
+      "editor": "Mediaset",
+      "official_urls": [
+        "https://mediasetinfinity.mediaset.it/",
+        "https://help.mediasetinfinity.mediaset.it/hc/it/articles/360020479660-Scopri-Mediaset-Infinity"
+      ],
+      "proof_url": "https://help.mediasetinfinity.mediaset.it/hc/it/articles/360020479660-Scopri-Mediaset-Infinity",
+      "stream_url": null,
+      "epg_id": null,
+      "notes": "Dirette ufficiali gratuite tramite Mediaset Infinity; alcuni contenuti richiedono account. Nessun endpoint M3U autorizzato verificato."
+    },
+    {
+      "id": "la7",
+      "name": "La7",
+      "country": "IT",
+      "region": null,
+      "group": "Generaliste",
+      "status": "B",
+      "lcn": 7,
+      "editor": "Cairo Communication",
+      "official_urls": [
+        "https://tg.la7.it/dirette-tv"
+      ],
+      "proof_url": "https://tg.la7.it/dirette-tv",
+      "stream_url": null,
+      "epg_id": null,
+      "notes": "Diretta sul sito ufficiale; endpoint M3U non verificato."
+    },
+    {
+      "id": "tv8",
+      "name": "TV8",
+      "country": "IT",
+      "region": null,
+      "group": "Generaliste",
+      "status": "B",
+      "lcn": 8,
+      "editor": "Sky Italia",
+      "official_urls": [
+        "https://www.tv8.it/streaming"
+      ],
+      "proof_url": "https://www.tv8.it/streaming",
+      "stream_url": null,
+      "epg_id": null,
+      "notes": "Pagina ufficiale streaming individuata; disponibilità del player variabile. Nessun endpoint M3U verificato."
+    },
     {
       "id": "top-calcio-24",
       "name": "Top Calcio 24",
@@ -13,11 +83,152 @@
       "official_urls": [
         "https://www.mediapason.it/topcalcio24/",
         "https://www.youtube.com/@QsvsTopCalcio24",
-        "https://apps.apple.com/it/app/top-calcio-24/id1607350456"
+        "https://www.mediapason.it/"
       ],
+      "proof_url": "https://www.mediapason.it/topcalcio24/",
       "stream_url": null,
       "epg_id": null,
-      "notes": "Mediapason indica sito, YouTube e app come modalità ufficiali. Nessun endpoint M3U autorizzato e testato in questa fase; mantenere come accesso esterno ufficiale."
+      "notes": "Mediapason indica sito, YouTube e app come modalità ufficiali. Diretta H24 sul canale YouTube verificato QSVS; nessun endpoint M3U autorizzato e testato."
+    },
+    {
+      "id": "telelombardia",
+      "name": "Telelombardia",
+      "country": "IT",
+      "region": "Lombardia",
+      "group": "Lombardia",
+      "status": "B",
+      "lcn": 10,
+      "editor": "Gruppo Mediapason",
+      "official_urls": [
+        "https://www.mediapason.it/telelombardia/",
+        "https://www.mediapason.it/"
+      ],
+      "proof_url": "https://www.mediapason.it/telelombardia/",
+      "stream_url": null,
+      "epg_id": null,
+      "notes": "Emittente lombarda del gruppo Mediapason; live indicata sul sito ufficiale. Nessun endpoint M3U autorizzato verificato."
+    },
+    {
+      "id": "telenova",
+      "name": "Telenova",
+      "country": "IT",
+      "region": "Lombardia",
+      "group": "Lombardia",
+      "status": "B",
+      "lcn": 18,
+      "editor": "Telenova",
+      "official_urls": [
+        "https://www.telenova.it/",
+        "https://www.telenova.it/emittente/"
+      ],
+      "proof_url": "https://www.telenova.it/emittente/",
+      "stream_url": null,
+      "epg_id": null,
+      "notes": "L'emittente dichiara diretta streaming da sito e app ufficiali. Nessun endpoint M3U autorizzato verificato."
+    },
+    {
+      "id": "telecolor",
+      "name": "Telecolor",
+      "country": "IT",
+      "region": "Lombardia",
+      "group": "Lombardia",
+      "status": "B",
+      "lcn": 17,
+      "editor": "Telecolor S.p.A.",
+      "official_urls": [
+        "https://www.telecolor.net/",
+        "https://www.telecolor.net/contatti/"
+      ],
+      "proof_url": "https://www.telecolor.net/contatti/",
+      "stream_url": null,
+      "epg_id": null,
+      "notes": "L'editore dichiara visione live su sito, app e pagina Facebook ufficiale. Nessun endpoint M3U autorizzato verificato."
+    },
+    {
+      "id": "espansione-tv",
+      "name": "Espansione TV",
+      "country": "IT",
+      "region": "Lombardia",
+      "group": "Lombardia",
+      "status": "B",
+      "lcn": 14,
+      "editor": "Espansione S.r.l.",
+      "official_urls": [
+        "https://www.espansionetv.it/diretta-tv/",
+        "https://etvplay.espansionetv.it/"
+      ],
+      "proof_url": "https://www.espansionetv.it/diretta-tv/",
+      "stream_url": null,
+      "epg_id": null,
+      "notes": "Pagina ufficiale Diretta TV con player live; EtvPlay offre streaming. Nessun endpoint M3U autorizzato verificato."
+    },
+    {
+      "id": "teletutto",
+      "name": "Teletutto",
+      "country": "IT",
+      "region": "Lombardia",
+      "group": "Lombardia",
+      "status": "B",
+      "lcn": 16,
+      "editor": "Teletutto",
+      "official_urls": [
+        "https://www.teletutto.it/"
+      ],
+      "proof_url": "https://www.teletutto.it/",
+      "stream_url": null,
+      "epg_id": null,
+      "notes": "Il sito ufficiale dichiara TT Diretta TV in streaming. Nessun endpoint M3U autorizzato verificato."
+    },
+    {
+      "id": "rete55",
+      "name": "Rete55",
+      "country": "IT",
+      "region": "Lombardia",
+      "group": "Lombardia",
+      "status": "B",
+      "lcn": null,
+      "editor": "Rete55",
+      "official_urls": [
+        "https://www.rete55.it/rete-55-web/"
+      ],
+      "proof_url": "https://www.rete55.it/rete-55-web/",
+      "stream_url": null,
+      "epg_id": null,
+      "notes": "Pagina ufficiale Rete55 Web con sezione Diretta Streaming. LCN non assegnato nel catalogo finché non riconfermato."
+    },
+    {
+      "id": "elive-brescia",
+      "name": "ÈliveBrescia TV",
+      "country": "IT",
+      "region": "Lombardia",
+      "group": "Lombardia",
+      "status": "B",
+      "lcn": 181,
+      "editor": "ÈliveBrescia",
+      "official_urls": [
+        "https://www.elivebrescia.tv/"
+      ],
+      "proof_url": "https://www.elivebrescia.tv/",
+      "stream_url": null,
+      "epg_id": null,
+      "notes": "L'editore dichiara dirette su Èlive TV e canali social; LCN 181 riportato dall'editore. Nessun endpoint M3U autorizzato verificato."
+    },
+    {
+      "id": "orobik-channel",
+      "name": "Orobik Channel 98",
+      "country": "IT",
+      "region": "Lombardia",
+      "group": "Lombardia",
+      "status": "B",
+      "lcn": 98,
+      "editor": "Orobik Channel",
+      "official_urls": [
+        "https://www.orobikchannel.it/"
+      ],
+      "proof_url": "https://www.orobikchannel.it/",
+      "stream_url": null,
+      "epg_id": null,
+      "notes": "Sito ufficiale con sezione La TV in diretta; dichiara copertura Lombardia, Piemonte orientale e parte del Veneto. Nessun endpoint M3U autorizzato verificato."
     }
   ]
 }
