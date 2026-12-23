@@ -195,7 +195,7 @@
     },
     {
       "name": "QVC",
-      "tvg_id": "QVC.it",
+      "tvg_id": "",
       "group": "Nazionali",
       "lcn": "32",
       "region": "",
@@ -267,11 +267,11 @@
     },
     {
       "name": "K2",
-      "tvg_id": "K2.it",
+      "tvg_id": "",
       "group": "Nazionali",
       "lcn": "41",
       "region": "",
-      "stream_host": "edge01.cdn.omxx.net",
+      "stream_host": "edge02.cdn.omxx.net",
       "review_status": "da_verificare"
     },
     {
@@ -519,7 +519,7 @@
     },
     {
       "name": "Italian Fishing TV",
-      "tvg_id": "ItalianFishingTV.it",
+      "tvg_id": "",
       "group": "Nazionali",
       "lcn": "441",
       "region": "",
@@ -653,15 +653,6 @@
       "review_status": "da_verificare"
     },
     {
-      "name": "Bike Channel HD",
-      "tvg_id": "BIKE.it",
-      "group": "Nazionali",
-      "lcn": "",
-      "region": "",
-      "stream_host": "018e1901ad234f04ae16388eda6778e5.msvdn.net",
-      "review_status": "da_verificare"
-    },
-    {
       "name": "Comedy Central",
       "tvg_id": "Comedy.Central.it",
       "group": "Nazionali",
@@ -712,7 +703,7 @@
       "group": "Nazionali",
       "lcn": "",
       "region": "",
-      "stream_host": "edge01.cdn.omxx.net",
+      "stream_host": "edge02.cdn.omxx.net",
       "review_status": "da_verificare"
     },
     {
@@ -721,7 +712,7 @@
       "group": "Nazionali",
       "lcn": "",
       "region": "",
-      "stream_host": "edge01.cdn.omxx.net",
+      "stream_host": "edge02.cdn.omxx.net",
       "review_status": "da_verificare"
     },
     {
@@ -730,7 +721,7 @@
       "group": "Nazionali",
       "lcn": "",
       "region": "",
-      "stream_host": "edge01.cdn.omxx.net",
+      "stream_host": "edge02.cdn.omxx.net",
       "review_status": "da_verificare"
     },
     {
@@ -739,7 +730,7 @@
       "group": "Nazionali",
       "lcn": "",
       "region": "",
-      "stream_host": "edge01.cdn.omxx.net",
+      "stream_host": "edge02.cdn.omxx.net",
       "review_status": "da_verificare"
     },
     {
@@ -748,7 +739,7 @@
       "group": "Nazionali",
       "lcn": "",
       "region": "",
-      "stream_host": "edge01.cdn.omxx.net",
+      "stream_host": "edge02.cdn.omxx.net",
       "review_status": "da_verificare"
     },
     {
@@ -757,7 +748,7 @@
       "group": "Nazionali",
       "lcn": "",
       "region": "",
-      "stream_host": "edge01.cdn.omxx.net",
+      "stream_host": "edge02.cdn.omxx.net",
       "review_status": "da_verificare"
     },
     {
@@ -766,7 +757,7 @@
       "group": "Nazionali",
       "lcn": "",
       "region": "",
-      "stream_host": "edge01.cdn.omxx.net",
+      "stream_host": "edge02.cdn.omxx.net",
       "review_status": "da_verificare"
     },
     {
@@ -775,7 +766,7 @@
       "group": "Nazionali",
       "lcn": "",
       "region": "",
-      "stream_host": "edge01.cdn.omxx.net",
+      "stream_host": "edge02.cdn.omxx.net",
       "review_status": "da_verificare"
     },
     {
@@ -807,7 +798,7 @@
     },
     {
       "name": "TG Norba 24",
-      "tvg_id": "TGNORBA24.it",
+      "tvg_id": "",
       "group": "Notizie",
       "lcn": "",
       "region": "Puglia",
@@ -874,7 +865,7 @@
       "group": "Sport",
       "lcn": "",
       "region": "",
-      "stream_host": "edge01.cdn.omxx.net",
+      "stream_host": "edge02.cdn.omxx.net",
       "review_status": "da_verificare"
     },
     {
@@ -883,7 +874,7 @@
       "group": "Sport",
       "lcn": "",
       "region": "",
-      "stream_host": "edge01.cdn.omxx.net",
+      "stream_host": "edge02.cdn.omxx.net",
       "review_status": "da_verificare"
     },
     {
@@ -892,7 +883,7 @@
       "group": "Sport",
       "lcn": "",
       "region": "",
-      "stream_host": "edge01.cdn.omxx.net",
+      "stream_host": "edge02.cdn.omxx.net",
       "review_status": "da_verificare"
     },
     {
@@ -901,7 +892,7 @@
       "group": "Sport",
       "lcn": "",
       "region": "",
-      "stream_host": "edge01.cdn.omxx.net",
+      "stream_host": "edge02.cdn.omxx.net",
       "review_status": "da_verificare"
     },
     {
@@ -1109,6 +1100,15 @@
       "lcn": "",
       "region": "Lombardia",
       "stream_host": "db142859fd5541b09de25d6507f1f2d3.msvdn.net",
+      "review_status": "da_verificare"
+    },
+    {
+      "name": "Bike Channel HD",
+      "tvg_id": "",
+      "group": "Locali e altri",
+      "lcn": "",
+      "region": "",
+      "stream_host": "018e1901ad234f04ae16388eda6778e5.msvdn.net",
       "review_status": "da_verificare"
     },
     {
@@ -2035,7 +2035,7 @@
       "group": "Locali e altri",
       "lcn": "",
       "region": "",
-      "stream_host": "edge01.cdn.omxx.net",
+      "stream_host": "edge02.cdn.omxx.net",
       "review_status": "da_verificare"
     },
     {
@@ -2044,7 +2044,7 @@
       "group": "Locali e altri",
       "lcn": "",
       "region": "",
-      "stream_host": "edge01.cdn.omxx.net",
+      "stream_host": "edge02.cdn.omxx.net",
       "review_status": "da_verificare"
     },
     {
@@ -2053,7 +2053,7 @@
       "group": "Locali e altri",
       "lcn": "",
       "region": "",
-      "stream_host": "edge01.cdn.omxx.net",
+      "stream_host": "edge02.cdn.omxx.net",
       "review_status": "da_verificare"
     },
     {
@@ -2062,7 +2062,7 @@
       "group": "Locali e altri",
       "lcn": "",
       "region": "",
-      "stream_host": "edge01.cdn.omxx.net",
+      "stream_host": "edge02.cdn.omxx.net",
       "review_status": "da_verificare"
     },
     {
@@ -2071,7 +2071,7 @@
       "group": "Locali e altri",
       "lcn": "",
       "region": "",
-      "stream_host": "edge01.cdn.omxx.net",
+      "stream_host": "edge02.cdn.omxx.net",
       "review_status": "da_verificare"
     },
     {
@@ -2080,7 +2080,7 @@
       "group": "Locali e altri",
       "lcn": "",
       "region": "",
-      "stream_host": "edge01.cdn.omxx.net",
+      "stream_host": "edge02.cdn.omxx.net",
       "review_status": "da_verificare"
     },
     {
@@ -2089,7 +2089,7 @@
       "group": "Locali e altri",
       "lcn": "",
       "region": "",
-      "stream_host": "edge01.cdn.omxx.net",
+      "stream_host": "edge02.cdn.omxx.net",
       "review_status": "da_verificare"
     },
     {
