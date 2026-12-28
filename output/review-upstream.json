@@ -2,7 +2,7 @@
   "source": "https://raw.githubusercontent.com/Nanobuo/iptv-italia/main/lista_italia.m3u",
   "epg": "https://github.com/Nanobuo/iptv-italia/releases/download/dati/guida.xml.gz",
   "note": "Candidati upstream: presenza e raggiungibilità non dimostrano autorizzazione.",
-  "count": 315,
+  "count": 294,
   "channels": [
     {
       "name": "Rai 1",
@@ -159,7 +159,7 @@
     },
     {
       "name": "TV 2000",
-      "tvg_id": "TV2000.it",
+      "tvg_id": "tv2000.it",
       "group": "Nazionali",
       "lcn": "28",
       "region": "",
@@ -231,7 +231,7 @@
     },
     {
       "name": "Discovery Channel",
-      "tvg_id": "Discovery.it",
+      "tvg_id": "discovery.it",
       "group": "Nazionali",
       "lcn": "37",
       "region": "",
@@ -263,15 +263,6 @@
       "lcn": "40",
       "region": "",
       "stream_host": "live02-seg.msf.cdn.mediaset.net",
-      "review_status": "da_verificare"
-    },
-    {
-      "name": "K2",
-      "tvg_id": "",
-      "group": "Nazionali",
-      "lcn": "41",
-      "region": "",
-      "stream_host": "edge02.cdn.omxx.net",
       "review_status": "da_verificare"
     },
     {
@@ -420,7 +411,7 @@
     },
     {
       "name": "Alma TV",
-      "tvg_id": "AlmaTV.it",
+      "tvg_id": "",
       "group": "Nazionali",
       "lcn": "65",
       "region": "",
@@ -600,7 +591,7 @@
     },
     {
       "name": "Rai Scuola",
-      "tvg_id": "RaiScuola.it",
+      "tvg_id": "",
       "group": "Rai",
       "lcn": "",
       "region": "",
@@ -698,93 +689,12 @@
       "review_status": "da_verificare"
     },
     {
-      "name": "Nickelodeon",
-      "tvg_id": "Nickelodeon.it",
-      "group": "Nazionali",
-      "lcn": "",
-      "region": "",
-      "stream_host": "edge02.cdn.omxx.net",
-      "review_status": "da_verificare"
-    },
-    {
-      "name": "Sky Arte",
-      "tvg_id": "Sky.Arte.it",
-      "group": "Nazionali",
-      "lcn": "",
-      "region": "",
-      "stream_host": "edge02.cdn.omxx.net",
-      "review_status": "da_verificare"
-    },
-    {
-      "name": "Sky Cinema Comedy",
-      "tvg_id": "Sky.Cinema.Comedy.it",
-      "group": "Nazionali",
-      "lcn": "",
-      "region": "",
-      "stream_host": "edge02.cdn.omxx.net",
-      "review_status": "da_verificare"
-    },
-    {
-      "name": "Sky Cinema Drama",
-      "tvg_id": "Sky.Cinema.Drama.it",
-      "group": "Nazionali",
-      "lcn": "",
-      "region": "",
-      "stream_host": "edge02.cdn.omxx.net",
-      "review_status": "da_verificare"
-    },
-    {
-      "name": "Sky Crime",
-      "tvg_id": "Sky.Crime.it",
-      "group": "Nazionali",
-      "lcn": "",
-      "region": "",
-      "stream_host": "edge02.cdn.omxx.net",
-      "review_status": "da_verificare"
-    },
-    {
-      "name": "Sky Documentaries",
-      "tvg_id": "Sky.Documentaries.it",
-      "group": "Nazionali",
-      "lcn": "",
-      "region": "",
-      "stream_host": "edge02.cdn.omxx.net",
-      "review_status": "da_verificare"
-    },
-    {
-      "name": "Sky Investigation",
-      "tvg_id": "Sky.Investigation.it",
-      "group": "Nazionali",
-      "lcn": "",
-      "region": "",
-      "stream_host": "edge02.cdn.omxx.net",
-      "review_status": "da_verificare"
-    },
-    {
-      "name": "Sky Serie",
-      "tvg_id": "Sky.Serie.it",
-      "group": "Nazionali",
-      "lcn": "",
-      "region": "",
-      "stream_host": "edge02.cdn.omxx.net",
-      "review_status": "da_verificare"
-    },
-    {
       "name": "Value 24 TV",
       "tvg_id": "VALUE.24.TV.it",
       "group": "Nazionali",
       "lcn": "",
       "region": "",
       "stream_host": "5f22d76e220e1.streamlock.net",
-      "review_status": "da_verificare"
-    },
-    {
-      "name": "Zona DAZN",
-      "tvg_id": "ZONADAZN.it",
-      "group": "Nazionali",
-      "lcn": "",
-      "region": "",
-      "stream_host": "edge02.cdn.omxx.net",
       "review_status": "da_verificare"
     },
     {
@@ -857,42 +767,6 @@
       "lcn": "",
       "region": "",
       "stream_host": "d2hrvno5bw6tg2.cloudfront.net",
-      "review_status": "da_verificare"
-    },
-    {
-      "name": "Sky Sport Max",
-      "tvg_id": "Sky.Sport.Max.it",
-      "group": "Sport",
-      "lcn": "",
-      "region": "",
-      "stream_host": "edge02.cdn.omxx.net",
-      "review_status": "da_verificare"
-    },
-    {
-      "name": "Sky Sport Moto GP",
-      "tvg_id": "Sky.Sport.MotoGP.it",
-      "group": "Sport",
-      "lcn": "",
-      "region": "",
-      "stream_host": "edge02.cdn.omxx.net",
-      "review_status": "da_verificare"
-    },
-    {
-      "name": "Sky Sport Tennis",
-      "tvg_id": "Sky.Sport.Tennis.it",
-      "group": "Sport",
-      "lcn": "",
-      "region": "",
-      "stream_host": "edge02.cdn.omxx.net",
-      "review_status": "da_verificare"
-    },
-    {
-      "name": "Sky Sport Uno",
-      "tvg_id": "Sky.Sport.Uno.it",
-      "group": "Sport",
-      "lcn": "",
-      "region": "",
-      "stream_host": "edge02.cdn.omxx.net",
       "review_status": "da_verificare"
     },
     {
@@ -2018,69 +1892,6 @@
       "lcn": "",
       "region": "Toscana",
       "stream_host": "router.xdevel.com",
-      "review_status": "da_verificare"
-    },
-    {
-      "name": "Sky Primafila 1",
-      "tvg_id": "",
-      "group": "Locali e altri",
-      "lcn": "",
-      "region": "",
-      "stream_host": "edge02.cdn.omxx.net",
-      "review_status": "da_verificare"
-    },
-    {
-      "name": "Sky Primafila 10",
-      "tvg_id": "",
-      "group": "Locali e altri",
-      "lcn": "",
-      "region": "",
-      "stream_host": "edge02.cdn.omxx.net",
-      "review_status": "da_verificare"
-    },
-    {
-      "name": "Sky Primafila 16",
-      "tvg_id": "",
-      "group": "Locali e altri",
-      "lcn": "",
-      "region": "",
-      "stream_host": "edge02.cdn.omxx.net",
-      "review_status": "da_verificare"
-    },
-    {
-      "name": "Sky Primafila 18",
-      "tvg_id": "",
-      "group": "Locali e altri",
-      "lcn": "",
-      "region": "",
-      "stream_host": "edge02.cdn.omxx.net",
-      "review_status": "da_verificare"
-    },
-    {
-      "name": "Sky Primafila 2",
-      "tvg_id": "",
-      "group": "Locali e altri",
-      "lcn": "",
-      "region": "",
-      "stream_host": "edge02.cdn.omxx.net",
-      "review_status": "da_verificare"
-    },
-    {
-      "name": "Sky Primafila 4",
-      "tvg_id": "",
-      "group": "Locali e altri",
-      "lcn": "",
-      "region": "",
-      "stream_host": "edge02.cdn.omxx.net",
-      "review_status": "da_verificare"
-    },
-    {
-      "name": "Sky Primafila 5",
-      "tvg_id": "",
-      "group": "Locali e altri",
-      "lcn": "",
-      "region": "",
-      "stream_host": "edge02.cdn.omxx.net",
       "review_status": "da_verificare"
     },
     {
