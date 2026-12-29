@@ -159,7 +159,7 @@
     },
     {
       "name": "TV 2000",
-      "tvg_id": "tv2000.it",
+      "tvg_id": "TV2000.it",
       "group": "Nazionali",
       "lcn": "28",
       "region": "",
@@ -231,7 +231,7 @@
     },
     {
       "name": "Discovery Channel",
-      "tvg_id": "discovery.it",
+      "tvg_id": "Discovery.it",
       "group": "Nazionali",
       "lcn": "37",
       "region": "",
@@ -411,7 +411,7 @@
     },
     {
       "name": "Alma TV",
-      "tvg_id": "",
+      "tvg_id": "AlmaTV.it",
       "group": "Nazionali",
       "lcn": "65",
       "region": "",
@@ -591,7 +591,7 @@
     },
     {
       "name": "Rai Scuola",
-      "tvg_id": "",
+      "tvg_id": "RaiScuola.it",
       "group": "Rai",
       "lcn": "",
       "region": "",
