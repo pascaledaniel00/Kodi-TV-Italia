@@ -2,7 +2,7 @@
   "source": "https://raw.githubusercontent.com/Nanobuo/iptv-italia/main/lista_italia.m3u",
   "epg": "https://github.com/Nanobuo/iptv-italia/releases/download/dati/guida.xml.gz",
   "note": "Candidati upstream: presenza e raggiungibilità non dimostrano autorizzazione.",
-  "count": 295,
+  "count": 294,
   "channels": [
     {
       "name": "Rai 1",
@@ -1091,15 +1091,6 @@
       "lcn": "",
       "region": "Liguria",
       "stream_host": "router.xdevel.com",
-      "review_status": "da_verificare"
-    },
-    {
-      "name": "Castrovillari Tv",
-      "tvg_id": "",
-      "group": "Locali e altri",
-      "lcn": "",
-      "region": "Calabria",
-      "stream_host": "msh0062.stream.seeweb.it",
       "review_status": "da_verificare"
     },
     {
