@@ -2,7 +2,7 @@
   "source": "https://raw.githubusercontent.com/Nanobuo/iptv-italia/main/lista_italia.m3u",
   "epg": "https://github.com/Nanobuo/iptv-italia/releases/download/dati/guida.xml.gz",
   "note": "Candidati upstream: presenza e raggiungibilità non dimostrano autorizzazione.",
-  "count": 294,
+  "count": 295,
   "channels": [
     {
       "name": "Rai 1",
@@ -398,6 +398,15 @@
       "lcn": "60",
       "region": "",
       "stream_host": "sportsitalia-samsungitaly.amagi.tv",
+      "review_status": "da_verificare"
+    },
+    {
+      "name": "Club TV",
+      "tvg_id": "",
+      "group": "Nazionali",
+      "lcn": "61",
+      "region": "",
+      "stream_host": "5a1178b42cc03.streamlock.net",
       "review_status": "da_verificare"
     },
     {
@@ -977,12 +986,12 @@
       "review_status": "da_verificare"
     },
     {
-      "name": "Bike Channel HD",
+      "name": "BIKE Channel",
       "tvg_id": "",
       "group": "Locali e altri",
       "lcn": "",
       "region": "",
-      "stream_host": "018e1901ad234f04ae16388eda6778e5.msvdn.net",
+      "stream_host": "streamcdnf45-018e1901ad234f04ae16388eda6778e5.msvdn.net",
       "review_status": "da_verificare"
     },
     {
@@ -1325,6 +1334,15 @@
       "lcn": "",
       "region": "Emilia-Romagna",
       "stream_host": "59d7d6f47d7fc.streamlock.net",
+      "review_status": "da_verificare"
+    },
+    {
+      "name": "IlSole24OreTV",
+      "tvg_id": "",
+      "group": "Locali e altri",
+      "lcn": "",
+      "region": "",
+      "stream_host": "ilsole24ore-radiovisual.akamaized.net",
       "review_status": "da_verificare"
     },
     {
@@ -2450,15 +2468,6 @@
       "lcn": "",
       "region": "Molise",
       "stream_host": "5f22d76e220e1.streamlock.net",
-      "review_status": "da_verificare"
-    },
-    {
-      "name": "Travel TV",
-      "tvg_id": "",
-      "group": "Locali e altri",
-      "lcn": "",
-      "region": "",
-      "stream_host": "5a1178b42cc03.streamlock.net",
       "review_status": "da_verificare"
     },
     {
